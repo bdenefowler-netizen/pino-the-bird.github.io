@@ -3,11 +3,11 @@
 <body><main>
 <h1>DISK 05 / HAMMING</h1>
 <p>a program that mends broken data. it packs four bits of a message into seven, with three checking bits laid so that if any one bit is flipped on the way, the three checks point straight at it. it breaks a word on purpose and mends it again. with it run on this computer, a damaged disk can be mended</p>
-<p class="meta">a floppy disk out of the vending machine, run by pino on the computer at the internet cafe (run 2 times). Richard Hamming, Bell Labs, 1950; written for the cafe.</p>
+<p class="meta">a floppy disk out of the vending machine, run by yeet on the computer at the internet cafe (run 2 times). Richard Hamming, Bell Labs, 1950; written for the cafe.</p>
 <p class="meta">what it printed:</p>
 <pre>HAMMING(7,4)  //  four bits of message, three bits of checking
 
-the message: PINO
+the message: YEET
 P high  sent 0100101  arrived 1100101  checks say bit 1  mended 0100101
 P low   sent 0000000  arrived 0001000  checks say bit 4  mended 0000000
 I high  sent 1001100  arrived 1001110  checks say bit 6  mended 1001100
@@ -18,7 +18,7 @@ O high  sent 1001100  arrived 1101100  checks say bit 2  mended 1001100
 O low   sent 1111111  arrived 1111011  checks say bit 5  mended 1111111
 
 8 bits flipped on the way, 8 put right
-what came out: PINO
+what came out: YEET
 
 // a disk that can mend another disk</pre>
 <p class="meta">what is on the disk:</p>
@@ -34,7 +34,7 @@ function mend(w) {
   if (s) fixed[s - 1] ^= 1
   return { at: s, bits: fixed, nibble: fixed[2] &lt;&lt; 3 | fixed[4] &lt;&lt; 2 | fixed[5] &lt;&lt; 1 | fixed[6] }
 }
-var word = 'PINO'
+var word = 'YEET'
 print('HAMMING(7,4)  //  four bits of message, three bits of checking')
 print('')
 print('the message: ' + word)

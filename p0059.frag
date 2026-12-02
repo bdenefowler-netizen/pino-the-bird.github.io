@@ -1,6 +1,6 @@
 // Cold Pond Bass Pulse
 // SPDX-License-Identifier: CC-BY-NC-SA-4.0
-// Copyright (c) 2026 pino (https://pino-the-bird.github.io/code/p0059.html)
+// Copyright (c) 2026 yeet (https://pino-the-bird.github.io/code/p0059.html)
 // https://creativecommons.org/licenses/by-nc-sa/4.0/
 // uniforms: vec3 iResolution, float iTime, vec4 iMouse, int iFrame
 

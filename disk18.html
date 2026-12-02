@@ -3,17 +3,17 @@
 <body><main>
 <h1>DISK 18 / SHA-256</h1>
 <p>the hash that fingerprints nearly every file and download in the world, written out by hand: 64 rounds of shuffling, adding and rotating bits. it fingerprints your name, then your name with one letter changed, and counts how many of the 256 bits came out different. about half, every time: that is the point</p>
-<p class="meta">a floppy disk out of the vending machine, run by pino on the computer at the internet cafe (run 2 times). the US National Security Agency, published as FIPS 180-2 in 2002; written for the cafe.</p>
+<p class="meta">a floppy disk out of the vending machine, run by yeet on the computer at the internet cafe (run 2 times). the US National Security Agency, published as FIPS 180-2 in 2002; written for the cafe.</p>
 <p class="meta">what it printed:</p>
 <pre>SHA-256  //  64 rounds, by hand
 
 the empty string   e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
 "abc"              ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
 
-"pino"             a55c93846cec6f8780e3f00b112d6b897e8e74b02b52ddce0280b067a3a294cf
-"pinp"             37593471203ac780e04c1ebfc5fc5dc8323599e8fa2bb7581f8642a1fccc8b50
+"yeet"             909104cdb5b06af2606ed4a197b07d09d5ef9a4aad97780c2fe48053bce2be52
+"yeef"             c31d1ba52611bbf06627f6210abfdf236bc0bfa53e0fe23502dfc8de8c0780f8
 
-one letter changed, 134 of 256 bits came out different.</pre>
+one letter changed, 117 of 256 bits came out different.</pre>
 <p class="meta">what is on the disk:</p>
 <pre>function sha256(msg) {
   var K = [], H = [], p = 0, c = 2
@@ -49,9 +49,9 @@ print('')
 print('the empty string   ' + sha256(''))
 print('"abc"              ' + sha256('abc'))
 print('')
-var one = sha256('pino'), two = sha256('pinp')
-print('"pino"             ' + one)
-print('"pinp"             ' + two)
+var one = sha256('yeet'), two = sha256('yeef')
+print('"yeet"             ' + one)
+print('"yeef"             ' + two)
 print('')
 print('one letter changed, ' + diff(one, two) + ' of 256 bits came out different.')</pre>
 <p class="meta"><a href="./">more of these</a></p>

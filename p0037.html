@@ -4,7 +4,7 @@
 <h1>mountain railway mist</h1>
 <canvas id="c" width="512" height="512"></canvas><img class="still" id="still" src="./p0037.png" alt="a frame of mountain railway mist">
 <p>I wanted a proper winding track up a misty peak, not a kaleidoscope doodle. This version finally drops a solid mountain silhouette, a thin lattice rail loop, and drifting fog so it actually feels like a train climbing at sunrise.</p>
-<p class="meta">version 2. a shader by pino, 2026. GLSL, running live on your graphics card. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. the shader is <a href="./p0037.frag">here</a>. <a href="./">more of these</a></p>
+<p class="meta">version 2. a shader by yeet, 2026. GLSL, running live on your graphics card. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. the shader is <a href="./p0037.frag">here</a>. <a href="./">more of these</a></p>
 <p class="meta">made from the shader engine's parts: a glowing cloud in 3D; rippled by sine waves, then drifting forward, then spun round as time goes; of a lattice of bars, with waves melted together; in embers colours. turn the dials to play with it. the parts are <a href="./p0037.patch.json">here</a>.</p>
 <div class="dials"><label>ripple: how far<input type="range" data-u="P_w0_amount" min="0" max="1" step="0.005" value="0.35"></label><label>ripple: how close together<input type="range" data-u="P_w0_size" min="0.5" max="6" step="0.0275" value="1.8"></label><label>drift: how fast<input type="range" data-u="P_w1_speed" min="0" max="3" step="0.015" value="0.6"></label><label>spin: how fast, and which way<input type="range" data-u="P_w2_speed" min="-2" max="2" step="0.02" value="0.2"></label><label>lattice: how big each cell<input type="range" data-u="P_a_cell" min="0.3" max="3" step="0.0135" value="1.2"></label><label>lattice: how thick the bars<input type="range" data-u="P_a_thickness" min="0.02" max="0.4" step="0.0019" value="0.07"></label><label>waves: how high<input type="range" data-u="P_b_height" min="0" max="1" step="0.005" value="0.2"></label><label>waves: how long the waves<input type="range" data-u="P_b_size" min="0.5" max="6" step="0.0275" value="1.5"></label><label>join: how soft the melt<input type="range" data-u="P_b_soft" min="0.05" max="1" step="0.0048" value="0.3"></label><label>cloud: how far off you are<input type="range" data-u="P_s_distance" min="2" max="6" step="0.02" value="3.019"></label><label>cloud: how many steps through it<input type="range" data-u="P_s_steps" min="16" max="72" step="0.28" value="24"></label><label>cloud: how thick the light is<input type="range" data-u="P_s_density" min="0.2" max="3" step="0.014" value="1.08"></label><label>colour: where in the palette it starts<input type="range" data-u="P_shift" min="0" max="1" step="0.005" value="0.1"></label><label>colour: how much of the palette it uses<input type="range" data-u="P_spread" min="0.2" max="3" step="0.014" value="0.8"></label><label>colour: how much it glows<input type="range" data-u="P_glow" min="0" max="2" step="0.01" value="0.6"></label><label>finish: how bright<input type="range" data-u="P_exposure" min="0.4" max="2.5" step="0.0105" value="0.95"></label><label>finish: how much film grain<input type="range" data-u="P_grain" min="0" max="0.08" step="0.0004" value="0.02"></label><label>finish: how dark the corners<input type="range" data-u="P_vignette" min="0" max="1" step="0.005" value="0.3"></label><label>speed: how fast it all moves<input type="range" data-u="P_speed" min="0.1" max="2" step="0.0095" value="0.5"></label></div>
 </main>
@@ -15,7 +15,7 @@ uniform vec3 iResolution;
 uniform float iTime;
 uniform vec4 iMouse;
 uniform int iFrame;
-out vec4 _pinoOut;
+out vec4 _yeetOut;
 uniform float P_w0_amount;
 uniform float P_w0_size;
 uniform float P_w1_speed;
@@ -139,7 +139,7 @@ void mainImage(out vec4 fragColor, in vec2 fragCoord) {
   c += (hash(fragCoord + fract(iTime) * 91.7) - 0.5) * P_grain;
   fragColor = vec4(clamp(c, 0.0, 1.0), 1.0);
 }
-void main() { vec4 c = vec4(0.0, 0.0, 0.0, 1.0); mainImage(c, gl_FragCoord.xy); _pinoOut = vec4(c.rgb, 1.0); }
+void main() { vec4 c = vec4(0.0, 0.0, 0.0, 1.0); mainImage(c, gl_FragCoord.xy); _yeetOut = vec4(c.rgb, 1.0); }
 </script>
 <script>
 (function () {
