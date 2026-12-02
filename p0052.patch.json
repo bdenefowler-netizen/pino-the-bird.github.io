@@ -1,0 +1,52 @@
+{
+  "space": {
+    "part": "tunnel",
+    "zoom": 1.2
+  },
+  "warps": [
+    {
+      "part": "drift",
+      "speed": 0.9
+    },
+    {
+      "part": "spin",
+      "speed": 0.12
+    },
+    {
+      "part": "ripple",
+      "amount": 0.25,
+      "size": 3
+    },
+    {
+      "part": "repeat",
+      "cell": 3
+    }
+  ],
+  "form": {
+    "part": "gyroid",
+    "scale": 4,
+    "thickness": 0.12
+  },
+  "with": {
+    "part": "shells",
+    "join": "mix",
+    "spacing": 0.4,
+    "thickness": 0.05,
+    "soft": 0.3
+  },
+  "colour": {
+    "palette": "moss",
+    "by": "depth",
+    "shift": 0.2,
+    "spread": 2.5,
+    "glow": 0.8
+  },
+  "finish": {
+    "tone": "filmic",
+    "exposure": 1,
+    "grain": 0.02,
+    "vignette": 0.2
+  },
+  "speed": 0.5,
+  "samples": 1
+}

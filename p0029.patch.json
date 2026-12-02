@@ -1,0 +1,49 @@
+{
+  "space": {
+    "part": "tunnel",
+    "zoom": 1.012
+  },
+  "warps": [
+    {
+      "part": "drift",
+      "speed": 0.81
+    },
+    {
+      "part": "twist",
+      "amount": 0.32
+    },
+    {
+      "part": "ripple",
+      "amount": 0.377,
+      "size": 3.105
+    }
+  ],
+  "form": {
+    "part": "cells",
+    "scale": 1.413,
+    "edge": 0.093
+  },
+  "with": {
+    "part": "clouds",
+    "join": "add",
+    "scale": 1.399,
+    "layers": 4.1,
+    "cover": 0.539,
+    "soft": 0.39
+  },
+  "colour": {
+    "palette": "neon",
+    "by": "field",
+    "shift": 0.162,
+    "spread": 1.67,
+    "glow": 0.779
+  },
+  "finish": {
+    "tone": "filmic",
+    "exposure": 1.23,
+    "grain": 0.022,
+    "vignette": 0.256
+  },
+  "speed": 0.592,
+  "samples": 1
+}
