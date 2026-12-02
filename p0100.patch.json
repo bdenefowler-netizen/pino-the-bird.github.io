@@ -1,0 +1,49 @@
+{
+  "space": {
+    "part": "polar",
+    "zoom": 1.467,
+    "arms": 5.216
+  },
+  "warps": [
+    {
+      "part": "repeat",
+      "cell": 2.5
+    },
+    {
+      "part": "breathe",
+      "amount": 0.18,
+      "size": 1.2
+    },
+    {
+      "part": "ripple",
+      "amount": 0.25,
+      "size": 2
+    }
+  ],
+  "form": {
+    "part": "sphere",
+    "size": 1
+  },
+  "with": {
+    "part": "lattice",
+    "join": "cut",
+    "cell": 0.385,
+    "thickness": 0.109,
+    "soft": 0.613
+  },
+  "colour": {
+    "palette": "ember",
+    "by": "field",
+    "shift": 0,
+    "spread": 0.86,
+    "glow": 0.96
+  },
+  "finish": {
+    "tone": "filmic",
+    "exposure": 1.158,
+    "grain": 0.024,
+    "vignette": 0.116
+  },
+  "speed": 0.51,
+  "samples": 1
+}

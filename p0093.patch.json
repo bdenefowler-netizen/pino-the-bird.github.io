@@ -1,0 +1,44 @@
+{
+  "space": {
+    "part": "flat",
+    "zoom": 2.5
+  },
+  "warps": [
+    {
+      "part": "drift",
+      "speed": 0.3
+    },
+    {
+      "part": "breathe",
+      "amount": 0.15,
+      "size": 0.796
+    }
+  ],
+  "form": {
+    "part": "box",
+    "size": 1.018,
+    "round": 0.204
+  },
+  "with": {
+    "part": "box",
+    "join": "cut",
+    "size": 0.9,
+    "round": 0.2,
+    "soft": 0.105
+  },
+  "colour": {
+    "palette": "bone",
+    "by": "depth",
+    "shift": 0.267,
+    "spread": 1.314,
+    "glow": 0.3
+  },
+  "finish": {
+    "tone": "soft",
+    "exposure": 1,
+    "grain": 0.02,
+    "vignette": 0.246
+  },
+  "speed": 0.612,
+  "samples": 1
+}

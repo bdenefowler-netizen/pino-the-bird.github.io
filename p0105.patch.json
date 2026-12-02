@@ -1,0 +1,46 @@
+{
+  "space": {
+    "part": "flat",
+    "zoom": 1.554
+  },
+  "warps": [
+    {
+      "part": "breathe",
+      "amount": 0.148,
+      "size": 2.417
+    },
+    {
+      "part": "ripple",
+      "amount": 0.221,
+      "size": 2.5
+    },
+    {
+      "part": "repeat",
+      "cell": 2.563
+    },
+    {
+      "part": "drift",
+      "speed": 0.225
+    }
+  ],
+  "form": {
+    "part": "waves",
+    "size": 0.5,
+    "height": 0.04
+  },
+  "colour": {
+    "palette": "ember",
+    "by": "field",
+    "shift": 0,
+    "spread": 3,
+    "glow": 0.063
+  },
+  "finish": {
+    "tone": "soft",
+    "exposure": 1.17,
+    "grain": 0.014,
+    "vignette": 0.13
+  },
+  "speed": 0.584,
+  "samples": 1
+}
